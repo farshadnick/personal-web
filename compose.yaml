@@ -1,0 +1,14 @@
+name: personal-web
+services:
+  website:
+    build: .
+    ports:
+      - "8040:8080"
+    restart: unless-stopped
+    read_only: true
+    tmpfs:
+      - /tmp
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
