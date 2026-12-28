@@ -7,7 +7,7 @@ COPY app ./app
 COPY components ./components
 COPY public ./public
 COPY next.config.js postcss.config.js tailwind.config.ts tsconfig.json ./
-RUN npm run build
+RUN NEXT_PUBLIC_CONTACT_ENABLED=1 npm run build
 
 FROM nginxinc/nginx-unprivileged:stable-alpine
 COPY nginx.conf /etc/nginx/conf.d/default.conf

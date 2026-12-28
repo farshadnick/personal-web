@@ -1,6 +1,6 @@
 # Farshadnick
 
-Personal portfolio built with Next.js, TypeScript and React. The site includes a career timeline, event albums, mentoring, bilingual LinkedIn recommendations and a workflow estimator.
+Personal portfolio built with Next.js, TypeScript and React. The site includes a career timeline, event albums, mentoring, bilingual LinkedIn recommendations and business transformation and an email contact form.
 
 ## Docker Compose
 
@@ -20,7 +20,7 @@ Run `node offline.cjs` to rebuild Farshad.html for offline viewing in a browser 
 
 ## Editing the site
 
-Edit `components/site/Portfolio.tsx` for the hero, leadership roles, events, LinkedIn recommendations, photos, links and WhatsApp destination. Layout, motion and reduced-motion styles live in `app/globals.css`. The transparent portrait is in `public/images/farshad.png`. The four typefaces are self-hosted with their license files. No API credentials, trackers or form backend are needed.
+Edit `components/site/Portfolio.tsx` for the hero, leadership roles, events, LinkedIn recommendations, photos, links and WhatsApp destination. Layout, motion and reduced-motion styles live in `app/globals.css`. The transparent portrait is in `public/images/farshad.png`. The four typefaces are self-hosted with their license files. The Docker contact form uses a private email service. Static exports use an email draft link.
 
 ## Editorial sources
 
@@ -28,7 +28,8 @@ Edit `components/site/Portfolio.tsx` for the hero, leadership roles, events, Lin
 - ADLAS, Alibaba Travels, ZarinPal and WorldSkills are documented in the owner’s original site, especially Experience.tsx and Awards.tsx. The Alibaba numbers describe collaboration across projects. Direct report counts are unspecified.
 - [PackOps introduction](https://www.youtube.com/watch?v=ntftRdSKFo4) identifies Farshad as founder. The timeline marks that role as ongoing. The DevOps Iran date refers to the announcement month, and the ADLAS date is the start month in the original CV.
 - The Alibaba group portrait is from [Farshad’s Alibaba farewell](https://www.linkedin.com/posts/farshadnickfetrat_alibaba-farshadnick-devops-activity-7259516913200906240-OhAm).
-- The site presents two [LinkedIn recommendation excerpts](https://www.linkedin.com/in/farshadnickfetrat/details/recommendations/), with original English and Persian translations. Portraits are from [Amir Mohammad Moradi’s post](https://www.linkedin.com/posts/amir-mohammad-moradi-726066243_%D8%A8%D8%B9%D8%AF-%D8%A7%D8%B2-%DB%B1%DB%B2-%D8%B3%D8%A7%D8%B9%D8%AA-%D8%B4%DB%8C%D9%81%D8%AA-%DA%A9%D8%A7%D8%B1%DB%8C-%D9%88-%D9%81%DA%A9%D8%B1-%DA%A9%D8%B1%D8%AF%D9%86-%D8%A8%D9%87-%D8%A7%DB%8C%D9%86%DA%A9%D9%87-activity-7122965700066844673-2Odl) and [Iman Abrehdari’s article](https://www.linkedin.com/pulse/implementing-sre-cultural-values-iman-abrehdari-xhz2f). Roles follow the [PackOps instructor listing](https://packops.ir/product/packterm-term-1/).
+- The site presents bilingual summaries of all nine received [LinkedIn recommendations](https://www.linkedin.com/in/farshadnickfetrat/details/recommendations/?detailScreenTabIndex=0), with portraits and profile links from the same page. Leadership roles appear first, followed by explicitly senior specialists, then other professionals. Original source order is preserved within each level. Amir Mohammad Moradi’s SRE Team Lead and Iman Abrehdari’s SRE Tech Lead titles are documented in the [PackOps instructor listing](https://packops.ir/product/packterm-term-1/). Other titles follow the recommendation page. The summaries are labeled and link to the originals.
+
 
 ## Event media
 
@@ -49,4 +50,6 @@ The 12 albums include 39 documentary photographs and one official webinar poster
 
 ## Mentoring and business evaluation
 
-The mentoring link opens [PackOps mentoring](https://packops.ir/services/mentoring/). The workflow estimator multiplies a weekly task count by minutes per task and divides by 60. The suggested experiments are illustrative. No form data is stored or submitted to a server. Selecting the optional WhatsApp link opens a conversation with the calculated inputs in a message draft.
+The mentoring link opens PackOps mentoring. Business transformation covers intelligence, process automation and team capacity. Docker serves a contact form through a private Node service. Gmail uses STARTTLS on port 587. Credentials are read from a Docker secret outside the repository, configured by CONTACT_CONFIG in an ignored .env file. Copy mail.env.example to a private location and fill SMTP_USER, SMTP_PASSWORD and CONTACT_TO there. Never commit that file. Static exports open a prepared email draft.
+
+Contact requests are retained in a private Docker volume for 90 days. Failed email delivery is reported honestly and requests remain available through docker compose exec contact node inbox.mjs. No automatic resend is performed.

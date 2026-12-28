@@ -1,0 +1,8 @@
+**
+!server/
+!server/api.mjs
+!server/start.mjs
+!server/inbox.mjs
+
+!server/package.json
+!server/package-lock.json

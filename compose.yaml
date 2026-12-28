@@ -12,3 +12,28 @@ services:
       - no-new-privileges:true
     cap_drop:
       - ALL
+    depends_on:
+      contact:
+        condition: service_healthy
+  contact:
+    build:
+      context: .
+      dockerfile: server/Dockerfile
+    secrets:
+      - mail
+    volumes:
+      - inbox:/data
+    restart: unless-stopped
+    read_only: true
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+    cap_add:
+      - SETGID
+      - SETUID
+volumes:
+  inbox:
+secrets:
+  mail:
+    file: ${CONTACT_CONFIG:-./mail.env.example}

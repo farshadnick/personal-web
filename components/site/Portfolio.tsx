@@ -34,23 +34,80 @@ const events = [
   {"key": "mentoring", "title": "DevOps in Action", "venue": "PackOps · Group mentoring", "date": "2024", "kind": "Mentoring", "text": "Arian Saberi and I met with the DevOps in Action students for a group mentoring session.", "photos": [{"file": "mentoring-1.jpg", "alt": "Students and mentors at the DevOps in Action meetup"}], "source": "https://packops.ir/events/devops-in-action-mentoring/"},
   {"key": "alibaba", "title": "Alibaba Travels", "venue": "Knowledge-sharing seminar", "date": "Jul 2023", "kind": "Talk", "text": "Alongside Mohammadreza Tavakoli and Sadegh Razaghi, I shared lessons from our work at Alibaba. My session explored how to weigh licensing, training and long-term support when choosing tools.", "photos": [{"file": "alibaba-1.jpg", "alt": "Farshad presenting at the Alibaba seminar"}, {"file": "alibaba-2.jpg", "alt": "A speaker in front of the presentation screen"}, {"file": "alibaba-3.jpg", "alt": "A presentation on the main stage"}, {"file": "alibaba-4.jpg", "alt": "Questions from attendees in the atrium"}, {"file": "alibaba-5.jpg", "alt": "Colleagues gathering at Alibaba"}], "source": "https://www.linkedin.com/feed/update/urn:li:activity:7088425070938726400/", "external": ["Watch my session", "https://www.linkedin.com/posts/farshadnickfetrat_alibabagroup-alibaba-%D8%B9%D9%84%DB%8C%D8%A8%D8%A7%D8%A8%D8%A7-activity-7091320241141501953-7Vsz"]},
 ]
+// Leadership roles first, then senior specialists. Preserve source order within each level.
 const recommendations = [
   {
-    name: 'Amir Mohammad Moradi',
-    role: 'SRE Team Lead · Snapp! Box',
-    photo: 'amir-mohammad-moradi.jpg',
-    profile: 'https://ir.linkedin.com/in/amir-mohammad-moradi-726066243',
-    en: 'What truly sets Farshad apart is his ability to mentor and lead with clarity and patience.',
-    fa: 'چیزی که فرشاد را واقعاً متمایز می‌کند، توانایی او در منتورینگ و رهبری با شفافیت و صبوری است.',
+    "name": "Amir Mohammad Moradi",
+    "role": "SRE Team Lead · Snapp! Box",
+    "photo": "amir-mohammad-moradi-726066243.jpg",
+    "profile": "https://www.linkedin.com/in/amir-mohammad-moradi-726066243/",
+    "en": "Clear, patient leadership and mentoring.",
+    "fa": "رهبری و منتورینگ شفاف و صبورانه."
   },
   {
-    name: 'Iman Abrehdari',
-    role: 'SRE Tech Lead · MyDigipay',
-    photo: 'iman-abrehdari.jpg',
-    profile: 'https://ae.linkedin.com/in/iman-abrehdari',
-    en: '…he teaches you every concept from scratch…',
-    fa: '…هر مفهومی را از پایه به شما آموزش می‌دهد…',
+    "name": "Iman Abrehdari",
+    "role": "SRE Tech Lead · MyDigipay",
+    "photo": "iman-abrehdari.jpg",
+    "profile": "https://www.linkedin.com/in/iman-abrehdari/",
+    "en": "Supportive teaching, from fundamentals to advanced concepts.",
+    "fa": "آموزش همراه با حمایت، از مبانی تا مفاهیم پیشرفته."
   },
+  {
+    "name": "Reza Asadi",
+    "role": "Senior DevOps Engineer",
+    "photo": "rez4sadi.jpg",
+    "profile": "https://www.linkedin.com/in/rez4sadi/",
+    "en": "Improves efficiency and supports colleagues through mentorship.",
+    "fa": "بهبود بهره‌وری و حمایت از همکاران از طریق منتورینگ."
+  },
+  {
+    "name": "Milad Darmandi",
+    "role": "Senior Security Analyst",
+    "photo": "miladdr70.jpg",
+    "profile": "https://www.linkedin.com/in/miladdr70/",
+    "en": "Explains complex systems clearly to nontechnical people.",
+    "fa": "توضیح روشن سیستم‌های پیچیده برای افراد غیرفنی."
+  },
+  {
+    "name": "Bahman Jafarzadeh",
+    "role": "Back-end Developer · ADLAS",
+    "photo": "bahman026.jpg",
+    "profile": "https://www.linkedin.com/in/bahman026/",
+    "en": "Shares knowledge and improves processes through teamwork.",
+    "fa": "اشتراک دانش و بهبود فرایندها با همکاری تیمی."
+  },
+  {
+    "name": "Ehsan Hedayatpour",
+    "role": "DevOps Engineer · Rabobank",
+    "photo": "ehsanhedayatpour.jpg",
+    "profile": "https://www.linkedin.com/in/ehsanhedayatpour/",
+    "en": "A valued Alibaba teammate with thoughtful problem-solving.",
+    "fa": "همکاری ارزشمند در علی‌بابا با توان حل مسئله."
+  },
+  {
+    "name": "Amirhossein Tahmasebi",
+    "role": "IT and Infrastructure",
+    "photo": "amirhosein-tahmasebi.jpg",
+    "profile": "https://www.linkedin.com/in/amirhosein-tahmasebi/",
+    "en": "A trusted collaborator across shared projects.",
+    "fa": "همکاری قابل‌اعتماد در پروژه‌های مشترک."
+  },
+  {
+    "name": "Ehsan Ghasemian",
+    "role": "DevOps Engineer",
+    "photo": "ehsan-ghasemian.jpg",
+    "profile": "https://www.linkedin.com/in/ehsan-ghasemian/",
+    "en": "Communicates clearly and teaches valuable lessons.",
+    "fa": "بیان روشن و آموزش نکات ارزشمند."
+  },
+  {
+    "name": "Oveis Pourhabib",
+    "role": "DevOps Engineer",
+    "photo": "oveis-p-16a98a21a.jpg",
+    "profile": "https://www.linkedin.com/in/oveis-p-16a98a21a/",
+    "en": "Values his work ethic and years of collaboration.",
+    "fa": "تأکید بر اخلاق کاری و سال‌ها تجربهٔ همکاری."
+  }
 ]
 
 function Brand(){
@@ -260,48 +317,45 @@ function Mentoring(){
   </section>
 }
 function Business(){
-  const [work,setWork]=useState(0)
-  const [volume,setVolume]=useState('10')
-  const [minutes,setMinutes]=useState('30')
-  const [consistent,setConsistent]=useState(true)
-  const [show,setShow]=useState(false)
-  const inputs=[Number(volume),Number(minutes)]
-  const valid=inputs.every(n=>Number.isSafeInteger(n)&&n>=1&&n<=100000)
-  const hours=inputs[0]*inputs[1]/60
-  const estimate=hours<0.1?'under 0.1':String(Math.round(hours*10)/10)
-  const [name,trial,metric]=processes[work]
-  const note='Hi Farshad, I’d like to discuss '+name.toLowerCase()+' with you. We handle '+volume+' tasks a week at about '+minutes+' minutes each.'
-  return <section id="business">
-    <div className="wrap section assessment">
-      <div data-reveal="">
-        <div className="label">AI transformation</div>
-        <h2>Evaluate your <em>business.</em></h2>
-        <p>Which routine eats up your team’s week? Estimate the time it takes and get <span className="marker">a first experiment</span> you can run before investing in AI.</p>
-      </div>
-      <form className="evaluation" onChange={()=>setShow(false)} onSubmit={e=>{e.preventDefault();if(valid)setShow(true)}}>
-        <label>What takes time?
-          <select value={work} onChange={e=>setWork(Number(e.target.value))}>{processes.map(([title],i)=><option key={title} value={i}>{title}</option>)}</select>
-        </label>
-        <div className="numbers">
-          <label>Tasks per week<input type="number" min="1" max="100000" required value={volume} onChange={e=>setVolume(e.target.value)}/></label>
-          <label>Minutes per task<input type="number" min="1" max="100000" required value={minutes} onChange={e=>setMinutes(e.target.value)}/></label>
-        </div>
-        <label>Does everyone follow the same steps?
-          <select value={consistent?'yes':'no'} onChange={e=>setConsistent(e.target.value==='yes')}><option value="yes">Yes, most of the time</option><option value="no">No, it varies</option></select>
-        </label>
-        <button className="button" type="submit">Evaluate my workflow <FiArrowRight aria-hidden/></button>
-        <div aria-live="polite">
-          {show && valid && <div className="result swap">
-            <h3>{estimate} {hours===1?'hour':'hours'} per week</h3>
-            <small>Estimated current workload. Actual savings depend on your trial.</small>
-            <p>{consistent?trial:'Start with five recent cases. Map the steps people took, agree on one checklist and test it for a week before introducing automation.'}</p>
-            <p>Compare {metric} before and after the trial.</p>
-            <a className="underline" href={whatsapp+'?text='+encodeURIComponent(note)} {...outside}>Discuss on WhatsApp <FaWhatsapp aria-hidden/></a>
-          </div>}
-        </div>
-      </form>
-    </div>
-  </section>
+  return <section id="business"><div className="wrap section assessment">
+    <div><div className="label">AI transformation</div><h2>Evaluate your <em>business.</em></h2>
+    <p>Make better decisions, automate repetitive processes and give your people more room to grow.</p>
+    <a className="button" href="#contact">Let’s explore the possibilities <FiArrowRight aria-hidden/></a></div>
+    <div className="evaluation business-cards">{[
+      ['01','Business intelligence','Connect information to the decisions that move your business forward.'],
+      ['02','Process automation','Reduce repetitive work while keeping your team in control.'],
+      ['03','Human capacity','Develop people, strengthen ownership and make space for meaningful work.']
+    ].map(([n,title,text])=><article key={n}><small>{n}</small><h3>{title}</h3><p>{text}</p></article>)}</div>
+  </div></section>
+}
+function ContactForm(){
+ const [status,setStatus]=useState('')
+ const [busy,setBusy]=useState(false)
+ const enabled=process.env.NEXT_PUBLIC_CONTACT_ENABLED==='1'
+ return <form className="evaluation contact-form" onSubmit={async e=>{
+   e.preventDefault()
+   const form=e.currentTarget
+   const data=Object.fromEntries(new FormData(form))
+   if(!enabled){window.location.href='mailto:'+email+'?subject='+encodeURIComponent('Website enquiry')+'&body='+encodeURIComponent(data.name+'\n'+data.email+'\n'+data.topic+'\n'+data.message);return}
+   setBusy(true);setStatus('')
+   try{
+    const response=await fetch('/api/contact',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data)})
+    const result=await response.json()
+    if(!response.ok)throw Error()
+    setStatus(result.notified?'Thank you. Your message has been emailed to Farshad.':'Your request has been saved. Email notification is delayed. You can also reach me on WhatsApp.')
+    form.reset()
+   }catch{setStatus('Your message could not be submitted. Please try again or contact me on WhatsApp.')}
+   finally{setBusy(false)}
+ }}>
+ <label>Your name<input name="name" required maxLength={64} autoComplete="name"/></label>
+ <label>Your email<input name="email" type="email" required maxLength={254} autoComplete="email"/></label>
+ <label>What would you like to discuss?<select name="topic">{[['intelligence','Business intelligence'],['automation','Process automation'],['capacity','Team development'],['mentoring','Mentoring'],['speaking','Speaking invitation'],['other','Something else']].map(([value,label])=><option key={value} value={value}>{label}</option>)}</select></label>
+ <label>Your message<textarea name="message" maxLength={750} rows={4}/></label>
+ <div hidden><label>Website<input name="website" tabIndex={-1} autoComplete="off"/></label></div>
+ <small>Your details are used to respond to your enquiry. Requests are retained for up to 90 days.</small>
+ <button className="button" disabled={busy}>{busy?'Sending…':enabled?'Send message':'Open email draft'} <FiArrowUpRight aria-hidden/></button>
+ <p role="status">{status}</p>
+ </form>
 }
 function Recommendations(){
   const [persian,setPersian] = useState(false)
@@ -310,7 +364,7 @@ function Recommendations(){
     <div className="wrap section">
       <div className="feedback-title" data-reveal="">
         <div>
-          <div className="label">LinkedIn recommendations</div>
+          <div className="label">9 LinkedIn recommendations</div>
           <h2 id="feedback-title">In their <em>words.</em></h2>
         </div>
         <div className="language" role="group" aria-label="Recommendation language">
@@ -330,14 +384,14 @@ function Recommendations(){
               <p>{person.role}</p>
             </div>
           </a>
-          <blockquote key={String(persian)} className="swap" lang={persian?'fa':'en'} dir={persian?'rtl':'ltr'} cite={source}>
-            <span className="quotesign" aria-hidden>“</span>
+          <div key={String(persian)} className="swap" lang={persian?'fa':'en'} dir={persian?'rtl':'ltr'}>
+
             {persian?person.fa:person.en}
-          </blockquote>
+          </div>
         </article>)}
       </div>
       <div className="recommendation-source">
-        <small lang={persian?'fa':'en'} dir={persian?'rtl':'ltr'}>{persian?'ترجمهٔ گزیده‌هایی از توصیه‌نامه‌های انگلیسی لینکدین':'Excerpts from LinkedIn recommendations'}</small>
+        <small lang={persian?'fa':'en'} dir={persian?'rtl':'ltr'}>{persian?'خلاصهٔ ۹ توصیه‌نامهٔ دریافتی لینکدین':'Summaries of all 9 received LinkedIn recommendations'}</small>
         <a className="underline" href={source} {...outside}>Read on LinkedIn <FiArrowUpRight aria-hidden/></a>
       </div>
     </div>
@@ -364,6 +418,7 @@ function Contact(){
         <small role="status">{message}</small>
       </div>
     </div>
+    <ContactForm/>
     <div className="bottom"><Brand/><div className="social">
       {[['LinkedIn',linkedin],['YouTube',youtube],['PackOps',packops]].map(([label,url])=><a key={url} href={url} {...outside}>{label} <FiArrowUpRight aria-hidden/></a>)}
     </div><a className="round" href="#home" aria-label="Back to top"><FiArrowUp aria-hidden/></a></div>

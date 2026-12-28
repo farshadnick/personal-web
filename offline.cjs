@@ -5,7 +5,7 @@ const React = require('react')
 const {renderToStaticMarkup} = require('react-dom/server')
 const read = file=>fs.readFileSync(file, 'utf8')
 const uri = (file,type)=>'data:'+type+';base64,'+fs.readFileSync(file).toString('base64')
-const source = read('components/site/Portfolio.tsx').replace('process.env.NEXT_PUBLIC_SITE_BASE_PATH', "''")
+const source = read('components/site/Portfolio.tsx').replace('process.env.NEXT_PUBLIC_CONTACT_ENABLED', "'0'").replace('process.env.NEXT_PUBLIC_SITE_BASE_PATH', "''")
 const code = ts.transpileModule(source,{compilerOptions:{
   jsx:ts.JsxEmit.React, target:ts.ScriptTarget.ES2020, module:ts.ModuleKind.CommonJS
 }}).outputText

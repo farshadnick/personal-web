@@ -38,3 +38,10 @@ next-env.d.ts
 !README.md
 n8n-*.json
 test-*.sh
+
+# Private contact settings and local contact data
+/private/
+*.sqlite*
+node_modules
+*.env
+.env.*
